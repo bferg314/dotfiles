@@ -102,7 +102,7 @@ echo
 # shared/mise/config.toml. mise itself came from the Brewfile. Replaces the
 # old nvm, python@3.14 formula and /usr/local/go installs.
 mise_install_tools || warn "Re-run 'mise install' in a new shell to finish."
-# Go tools that only ship as source (folgit, ...), through gup -- see
+# Go tools built from source (folgit, ...), through gup -- see
 # shared/gup/README.md. Needs mise's go, so it comes after the line above.
 go_tools_install || true
 echo

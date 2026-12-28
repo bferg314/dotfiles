@@ -146,7 +146,7 @@ Write-Host ""
 
 # ─── Go tools (gup) ───────────────────────────────────────────────────────────
 #
-# Go programs that only ship as source (folgit, ...), installed with
+# Go programs built from source (folgit, ...), installed with
 # `gup import` from shared/gup/gup.json into %USERPROFILE%\go\bin. Needs
 # mise's go and gup, so it comes after the section above.
 

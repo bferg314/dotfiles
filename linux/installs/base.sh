@@ -146,7 +146,7 @@ echo
 step "Installing mise..."
 if install_mise; then
     mise_install_tools || warn "Re-run 'mise install' in a new shell to finish."
-    # Go tools that only ship as source (folgit, ...), through gup -- see
+    # Go tools built from source (folgit, ...), through gup -- see
     # shared/gup/README.md. Needs mise's go, so it comes after the line above.
     go_tools_install || true
 else
