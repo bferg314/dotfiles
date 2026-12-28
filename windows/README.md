@@ -264,9 +264,10 @@ PASS/FAIL and exit non-zero on failure. Run one directly:
 pwsh -NoProfile -File windows\tests\wezterm-cleanup.tests.ps1
 pwsh -NoProfile -File windows\tests\menu.tests.ps1
 pwsh -NoProfile -File windows\tests\toolchain.tests.ps1
+pwsh -NoProfile -File windows\tests\self-update.tests.ps1
 ```
 
-CI runs all three under both hosts on every push, along with PSScriptAnalyzer (see
+CI runs all four under both hosts on every push, along with PSScriptAnalyzer (see
 [Checks](../readme.md#checks) in the top-level readme).
 
 `toolchain.tests.ps1` covers the winget manifest (unique ids, nothing mise now provides, build tools
@@ -324,7 +325,7 @@ platforms, so the Python or Node you get on Windows is the same version as on Li
 GitHub API calls (finding the latest font release) use `$env:GH_TOKEN`, `$env:GITHUB_TOKEN` or
 the `gh` CLI's login when one is available, which lifts the 60-an-hour anonymous rate limit.
 
-`bootstrap.ps1` and `Install Base Tools` both install **UniGetUI** (`Devolutions.UniGetUI`), a GUI over
+`bootstrap.ps1` and `Base tools` both install **UniGetUI** (`Devolutions.UniGetUI`), a GUI over
 winget, scoop, chocolatey, pip and npm. Its package id has moved twice — WingetUI, then
 `MartiCliment.UniGetUI` — and the older ids now resolve only to the pre-release channel, so the
 current one is pinned explicitly.
