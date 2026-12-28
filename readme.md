@@ -166,7 +166,7 @@ shared/                 configuration used on more than one platform
   nvim/init.vim           Neovim's entry point; sources the vimrc
   mise/config.toml        language runtimes and tooling pinned for every platform
   mise/mise.lock          the exact versions and checksums those resolve to (mise writes it)
-  gup/gup.json            Go tools that only ship as source (folgit), installed by gup
+  gup/gup.json            Go tools installed with `go install` (folgit), by gup
   git/                    gitconfig (included from ~/.gitconfig), delta.gitconfig, global ignore
   zellij/config.kdl       zellij config
   starship/               prompt themes (tokyo.toml is the one linked)
@@ -193,7 +193,7 @@ Who installs what, and why:
 | Kind of tool | Managed by | Where it is listed |
 |---|---|---|
 | Language runtimes and their tooling: Node, Python, Go, uv, ruff, gup | **mise**, on every OS | [`shared/mise/config.toml`](shared/mise/config.toml) |
-| Go programs that only ship as source, such as [folgit](https://github.com/bferg314/folgit) | **gup** (`go install` into `~/go/bin`), on every OS | [`shared/gup/gup.json`](shared/gup/gup.json) |
+| Go programs installed with `go install`, such as [folgit](https://github.com/bferg314/folgit) | **gup** (`go install` into `~/go/bin`), on every OS | [`shared/gup/gup.json`](shared/gup/gup.json) |
 | Rust | **rustup**, on every OS | the base installers |
 | Apps and CLI tools on macOS | **Homebrew** | [`mac/Brewfile`](mac/Brewfile) |
 | Apps and CLI tools on Windows | **winget** | [`windows/packages.psd1`](windows/packages.psd1) |

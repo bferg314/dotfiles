@@ -10,13 +10,13 @@ gup import --file shared/gup/gup.json
 which installs each one into `~/go/bin` (`%USERPROFILE%\go\bin` on Windows) at its latest version.
 gup reads this file and never writes to it, so it stays clean in the repo.
 
-This is for tools that are **only** distributed as Go source — no release binaries, no package. A
-tool with release binaries belongs in `shared/mise/config.toml` (or the Brewfile / `packages.psd1`),
+This is for tools installed with `go install`. A tool whose release binaries you would rather use
+belongs in `shared/mise/config.toml` (or the Brewfile / `packages.psd1`),
 where it is checksum-verified and needs no compiler. gup itself comes from mise.
 
 | Tool | Why it is here |
 |---|---|
-| [folgit](https://github.com/bferg314/folgit) | No releases yet; `go install` is the only way to get it |
+| [folgit](https://github.com/bferg314/folgit) | Installed with `go install`; it also has release binaries |
 
 ## Adding a tool
 
